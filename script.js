@@ -11,7 +11,7 @@
 
     // 메뉴 링크 클릭 시 모바일 메뉴 닫기
     nav.addEventListener('click', function (e) {
-      if (e.target.closest('a') && window.matchMedia('(max-width: 860px)').matches) {
+      if (e.target.closest('a') && window.matchMedia('(max-width: 1060px)').matches) {
         nav.classList.remove('open');
         toggle.setAttribute('aria-expanded', 'false');
         toggle.setAttribute('aria-label', '메뉴 열기');
