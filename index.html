@@ -1879,6 +1879,30 @@
       line-height: 1.66;
     }
 
+    .footer-blog {
+      margin: 0 0 16px;
+    }
+
+    .footer-blog-link {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 9px;
+      padding: 9px 14px;
+      border-radius: var(--r-sm);
+      background: rgba(3, 199, 90, 0.18);
+      border-left: 4px solid #03C75A;
+      color: #FFFFFF;
+      font-size: 0.95rem;
+      font-weight: 700;
+      transition: background-color 0.2s ease;
+    }
+
+    .footer-blog-link:hover {
+      background: rgba(3, 199, 90, 0.32);
+      text-decoration: underline;
+    }
+
     .footer-store-note {
       margin-top: 14px;
       padding: 11px 14px;
@@ -2070,7 +2094,76 @@
       padding: 3px 0;
     }
 
+    /* 시공사례 하단 네이버 블로그 바로가기 배너 */
+    .cases-blog-cta {
+      margin-top: 26px;
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      text-align: center;
+      background: var(--white);
+      border: 1.5px solid var(--border-strong);
+      border-top: 4px solid #03C75A;
+      border-radius: var(--r-xl);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .cases-blog-text {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.6;
+      word-break: keep-all;
+    }
+
+    .cases-blog-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 50px;
+      padding: 12px 24px;
+      border-radius: var(--r-md);
+      background: var(--navy);
+      color: var(--white);
+      font-size: 0.98rem;
+      font-weight: 800;
+      box-shadow: 0 6px 16px rgba(19, 43, 84, 0.2);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .cases-blog-btn:hover {
+      background: var(--navy-hover);
+      transform: translateY(-1px);
+    }
+
+    .blog-n-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      background: #03C75A;
+      color: var(--white);
+      font-size: 0.82rem;
+      font-weight: 900;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
     @media (max-width: 560px) {
+      .cases-blog-cta {
+        padding: 20px 16px;
+      }
+      .cases-blog-btn {
+        width: 100%;
+        max-width: 360px;
+        padding: 12px 16px;
+      }
       .case-card {
         padding: 20px 16px;
       }
@@ -2716,6 +2809,14 @@
               <dd>납작한 사각 LED등이 천장에 밀착되어 주방 앞쪽을 고르게 밝힙니다. 불을 켜도 손끝이 어둡던 주방이, 이제는 바닥까지 고르게 보입니다.</dd>
             </dl>
           </article>
+        </div>
+
+        <div class="cases-blog-cta">
+          <p class="cases-blog-text">더 많은 현장 기록은 네이버 블로그 「집수리는 돌봄이다」에서 보실 수 있습니다.</p>
+          <a href="https://blog.naver.com/jannykoo" target="_blank" rel="noopener noreferrer" class="cases-blog-btn" id="casesBlogLink">
+            <span class="blog-n-badge" aria-hidden="true">N</span>
+            네이버 블로그 보러가기 <span aria-hidden="true">↗</span>
+          </a>
         </div>
       </div>
     </section>
@@ -3609,6 +3710,13 @@
       <div class="footer-contacts">
         <div class="fc-line fc-navy">주거안전·집수리 상담: 010-4862-0802 (업무 중 부재 시 문자)</div>
         <div class="fc-line fc-teal">병원동행·돌봄 문의: onecare2019@naver.com (이메일 문의 전용)</div>
+      </div>
+
+      <div class="footer-blog">
+        <a href="https://blog.naver.com/jannykoo" target="_blank" rel="noopener noreferrer" class="footer-blog-link" id="footerBlogLink">
+          <span class="blog-n-badge" aria-hidden="true">N</span>
+          네이버 블로그 · 집수리는 돌봄이다 <span aria-hidden="true">↗</span>
+        </a>
       </div>
 
       <div class="footer-info">
