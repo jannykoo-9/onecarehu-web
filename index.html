@@ -1963,6 +1963,136 @@
     }
 
     /* =====================================================================
+       시공사례 Section (#cases)
+       ===================================================================== */
+    .cases-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .case-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--r-xl);
+      box-shadow: var(--shadow-md);
+      padding: 24px 22px;
+    }
+
+    .case-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .case-no {
+      background: var(--navy);
+      color: var(--white);
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .case-region {
+      background: var(--navy-soft);
+      color: var(--navy);
+      border: 1px solid var(--navy-border);
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .case-card h3 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.35;
+      margin-bottom: 16px;
+    }
+
+    .case-photos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .case-photos figure {
+      margin: 0;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--r-md);
+      overflow: hidden;
+    }
+
+    .case-photos img {
+      display: block;
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      object-position: center;
+      background: var(--bg);
+    }
+
+    .case-photos figcaption {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--text-sub);
+      padding: 6px 10px;
+      background: var(--white);
+      border-top: 1px solid var(--border);
+    }
+
+    .case-body {
+      display: grid;
+      grid-template-columns: 96px 1fr;
+      gap: 8px 14px;
+      margin: 0;
+    }
+
+    .case-body dt {
+      font-weight: 800;
+      color: var(--navy);
+      font-size: 0.9rem;
+      background: var(--navy-soft);
+      border-radius: var(--r-sm);
+      padding: 5px 10px;
+      height: fit-content;
+      text-align: center;
+    }
+
+    .case-body dd {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--text);
+      padding: 3px 0;
+    }
+
+    @media (max-width: 560px) {
+      .case-card {
+        padding: 20px 16px;
+      }
+      .case-photos img {
+        height: 200px;
+      }
+      .case-body {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+      .case-body dt {
+        justify-self: start;
+        margin-top: 8px;
+      }
+      .case-body dd {
+        margin-bottom: 6px;
+      }
+    }
+
+    /* =====================================================================
        Responsive Breakpoints
        ===================================================================== */
     @media (min-width: 640px) {
@@ -2010,18 +2140,21 @@
     }
 
     @media (min-width: 960px) {
-      .nav-desktop {
-        display: flex;
-      }
-      .hamburger {
-        display: none;
-      }
       .hero {
         padding: 50px 0 54px;
       }
       .cad-layout {
         grid-template-columns: 1.48fr 1fr;
         gap: 20px;
+      }
+    }
+
+    @media (min-width: 1240px) {
+      .nav-desktop {
+        display: flex;
+      }
+      .hamburger {
+        display: none;
       }
     }
 
@@ -2160,6 +2293,7 @@
       <nav class="nav-desktop" aria-label="주요 메뉴">
         <a href="#about">소개</a>
         <a href="#home-safety">주거안전·집수리</a>
+        <a href="#cases">시공사례</a>
         <a href="#hospital-care" class="nav-teal">병원동행·돌봄</a>
         <a href="#store" class="nav-amber">안전용품</a>
         <a href="#notice">공지·협동조합</a>
@@ -2184,6 +2318,7 @@
   <div class="mobile-drawer" id="mobileDrawer" aria-label="모바일 메뉴">
     <a href="#about">소개</a>
     <a href="#home-safety">주거안전·집수리</a>
+    <a href="#cases">시공사례</a>
     <a href="#hospital-care">병원동행·돌봄</a>
     <a href="#store">안전용품</a>
     <a href="#notice">공지·협동조합</a>
@@ -2207,9 +2342,9 @@
             <span class="badge-dot" aria-hidden="true"></span>
             서울 동작구 돌봄SOS·통합돌봄 제공기관
           </div>
-          <h1 class="hero-title">집수리부터 병원동행까지,<br />통합돌봄으로 이어갑니다</h1>
+          <h1 class="hero-title">어르신이 살던 집에서,<br />안전하게 오래 사시도록</h1>
           <p class="hero-subtitle">
-            원케어휴는 어르신의 안전한 집 안 생활을 위한 주거안전·집수리와 병원동행·돌봄 서비스를 분야별로 나누어 안내합니다.
+            집 안의 낙상 위험은 주거안전·집수리로 줄이고,<br />병원 가는 날은 병원동행·돌봄으로 함께합니다.
           </p>
         </div>
 
@@ -2244,6 +2379,103 @@
           <span>다산콜 120(3번)</span>
           <span class="public-pipe" aria-hidden="true">|</span>
           <span>안심돌봄120(1668-0120)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         2-B. 시공사례 3건 (#cases)
+         ===================================================================== -->
+    <section class="section section-navy-soft" id="cases">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">시공사례</span>
+          <h2 class="section-title">최근 시공 현장 세 곳</h2>
+          <p class="section-desc">어르신 댁의 욕실·침실·주방에서 실제로 시공한 내용입니다. 지역은 동 단위로만 표기했습니다.</p>
+        </div>
+
+        <div class="cases-list">
+          <article class="case-card">
+            <div class="case-head">
+              <span class="case-no">사례 1</span>
+              <span class="case-region">동작구 사당동</span>
+            </div>
+            <h3>욕실 문가에 손잡이 하나, 세면대 옆에 하나</h3>
+            <div class="case-photos">
+              <figure>
+                <img src="images/cases/case1-bath-mat-before.jpg" alt="욕실 미끄럼방지 매트 시공 전" width="1000" height="1189" loading="lazy" decoding="async" />
+                <figcaption>시공 전</figcaption>
+              </figure>
+              <figure>
+                <img src="images/cases/case1-bath-mat-after.jpg" alt="욕실 미끄럼방지 매트 시공 후" width="1000" height="1189" loading="lazy" decoding="async" />
+                <figcaption>시공 후 · 미끄럼방지 매트</figcaption>
+              </figure>
+              <figure>
+                <img src="images/cases/case1-bath-grab-bar.jpg" alt="욕실 문가에 설치한 스텐 안전손잡이" width="700" height="1310" loading="lazy" decoding="async" />
+                <figcaption>시공 후 · 스텐 안전손잡이</figcaption>
+              </figure>
+            </div>
+            <dl class="case-body">
+              <dt>시공 전</dt>
+              <dd>욕실 바닥이 타일 그대로여서 물이 튀면 미끄러웠고, 문을 열고 들어서며 몸이 쏠려도 잡을 곳은 문고리뿐이었습니다. 세면대 앞에 서고 일어설 때도 몸을 짚을 곳이 없었습니다.</dd>
+              <dt>개선 내용</dt>
+              <dd>문 앞에서 변기 옆·배수구 둘레까지 <b>미끄럼방지 매트(100×90cm)</b>를 깔았습니다. 문가 타일에는 나사로 고정하는 <b>스텐 안전손잡이</b>를, 세면대 옆에는 <b>흡착식 안전손잡이</b>를 설치했습니다.</dd>
+              <dt>시공 후</dt>
+              <dd>문을 열고 들어서는 길 전체가 매트로 덮여 물기로 미끄러질 일이 줄었고, 문가와 세면대 옆 두 곳에서 손을 짚고 설 수 있게 되었습니다. 배수구 입구는 열어 두었고, 손잡이는 잡고 흔들어 조임을 확인해 드렸습니다.</dd>
+            </dl>
+          </article>
+
+          <article class="case-card">
+            <div class="case-head">
+              <span class="case-no">사례 2</span>
+              <span class="case-region">동작구 상도동</span>
+            </div>
+            <h3>벽에 구멍 내지 않고 침대 옆에 세운 기둥형 안전손잡이</h3>
+            <div class="case-photos">
+              <figure>
+                <img src="images/cases/case2-bed-pole-before.jpg" alt="침대 옆 기둥형 안전손잡이 설치 전" width="1000" height="1333" loading="lazy" decoding="async" />
+                <figcaption>시공 전</figcaption>
+              </figure>
+              <figure>
+                <img src="images/cases/case2-bed-pole-after.jpg" alt="침대 옆 기둥형 안전손잡이 설치 후" width="1000" height="930" loading="lazy" decoding="async" />
+                <figcaption>시공 후 · 기둥형 안전손잡이</figcaption>
+              </figure>
+            </div>
+            <dl class="case-body">
+              <dt>시공 전</dt>
+              <dd>방 하나가 침실이자 부엌인 집이었습니다. 침대에서 일어나다 몸이 쏠려도 잡을 곳이 없었고, 욕실 바닥은 미끄러웠으며 문가에 몸을 짚을 자리도 없었습니다.</dd>
+              <dt>개선 내용</dt>
+              <dd>침대 옆 천장과 바닥 사이에 압력으로 고정하는 <b>기둥형 안전손잡이</b>를 세웠습니다(나사·못 없음). 욕실에는 <b>미끄럼방지 매트(90×150cm)</b>를 깔고, 문가에는 <b>부착형 안전바(효자봉)</b>를 붙였습니다.</dd>
+              <dt>시공 후</dt>
+              <dd>침대에서 일어나면 손이 바로 닿는 자리에 기둥이 서서 몸을 지탱하며 일어설 수 있게 되었습니다. 욕실 바닥은 매트로 덮었고, 문가에는 손바닥을 댈 곳이 생겼습니다. 천장 판이 천장에 맞닿았는지 확인했고, 한 달에 한 번 흔들어 조임을 확인하도록 안내했습니다.</dd>
+            </dl>
+          </article>
+
+          <article class="case-card">
+            <div class="case-head">
+              <span class="case-no">사례 3</span>
+              <span class="case-region">동작구 상도동</span>
+            </div>
+            <h3>어두운 주방, 낡은 2구 등기구를 사각 LED등으로</h3>
+            <div class="case-photos">
+              <figure>
+                <img src="images/cases/case3-kitchen-light-before.jpg" alt="주방 전등 교체 전(2구 등기구)" width="1000" height="1587" loading="lazy" decoding="async" />
+                <figcaption>시공 전 · 2구 등기구</figcaption>
+              </figure>
+              <figure>
+                <img src="images/cases/case3-kitchen-light-after.jpg" alt="주방 전등 교체 후(사각 LED등)" width="1000" height="1333" loading="lazy" decoding="async" />
+                <figcaption>시공 후 · 사각 LED등</figcaption>
+              </figure>
+            </div>
+            <dl class="case-body">
+              <dt>시공 전</dt>
+              <dd>겨울 오후인데도 주방 안쪽이 어두웠습니다. 낡은 갈색 2구 등기구가 가운데만 동그랗게 밝혀, 싱크대 앞과 가스레인지 앞이 서서 일할 때 그림자에 덮였습니다.</dd>
+              <dt>개선 내용</dt>
+              <dd>낡은 2구 등기구를 떼어내고 천장 상태(등기구 자리 벽지 들뜸, 물 샌 얼룩 없음)를 먼저 확인한 뒤 <b>사각 LED 60W 등기구</b>로 교체했습니다.</dd>
+              <dt>시공 후</dt>
+              <dd>납작한 사각 LED등이 천장에 밀착되어 주방 앞쪽을 고르게 밝힙니다. 불을 켜도 손끝이 어둡던 주방이, 이제는 바닥까지 고르게 보입니다.</dd>
+            </dl>
+          </article>
         </div>
       </div>
     </section>
