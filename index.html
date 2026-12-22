@@ -147,7 +147,7 @@
   }
   </script>
 
-  <!-- FAQPage Structured Data (JSON-LD) — Word-for-word match with 12 DOM FAQ items -->
+  <!-- FAQPage Structured Data (JSON-LD) — Word-for-word match with 13 DOM FAQ items -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -214,7 +214,7 @@
         "name": "동작구 돌봄SOS·통합돌봄 서비스는 어디로, 어떻게 신청하나요?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "공적 서비스 신청은 거주지 동주민센터 방문·전화, 서울시 다산콜 120(3번), 또는 안심돌봄120(1668-0120)으로 접수하실 수 있습니다. 원케어휴는 서울 동작구 돌봄SOS·통합돌봄 제공기관으로 지정·협약 분야의 현장 서비스를 제공합니다."
+          "text": "공적 서비스 신청은 거주지 동주민센터 방문·전화, 서울특별시 다산콜 120(3번), 또는 안심돌봄120(1668-0120)으로 접수하실 수 있습니다. 원케어휴는 서울 동작구 돌봄SOS·통합돌봄 제공기관으로 지정·협약 분야의 현장 서비스를 제공합니다."
         }
       },
       {
@@ -247,6 +247,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "현장 업무 중 문의가 누락되지 않도록 희망 지역(동)·시기·필요한 도움 내용을 기록으로 정확히 확인하고 회신드리기 위해 onecare2019@naver.com으로만 접수합니다. 첫 메일에는 주민등록번호·상세 주소·진료 기록 같은 민감한 개인정보는 적지 말고 간단한 문의 내용만 보내주세요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "시공 후 문제가 생기면 A/S는 어떻게 받나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "시공 후 손잡이 흔들림이나 작동 이상이 생기면 사진과 함께 연락 주세요. 상태를 먼저 확인한 뒤, 시공 보완이나 부품 교체 필요 여부를 안내해 드립니다. (제품 자체 보증 및 공적 연계·자비 시공 기준에 따라 처리 범위가 달라질 수 있습니다.)"
         }
       }
     ]
@@ -1481,6 +1489,16 @@
       color: var(--text);
     }
 
+    .email-reply-time {
+      margin-top: 10px;
+      padding: 9px 12px;
+      background: #FFFBEB;
+      border: 1px solid var(--amber-border);
+      border-radius: var(--r-sm);
+      font-weight: 800;
+      color: #92400E;
+    }
+
     .email-action-row {
       display: grid;
       grid-template-columns: 1fr;
@@ -2301,6 +2319,17 @@
       color: var(--text);
     }
 
+    .notice-map-link {
+      color: var(--navy);
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .notice-map-link:hover {
+      color: var(--teal);
+    }
+
     .notice-agenda {
       padding-left: 18px;
       display: flex;
@@ -2502,9 +2531,9 @@
       </a>
 
       <nav class="nav-desktop" aria-label="주요 메뉴">
+        <a href="#cases">시공사례</a>
         <a href="#about">소개</a>
         <a href="#home-safety">주거안전·집수리</a>
-        <a href="#cases">시공사례</a>
         <a href="#hospital-care" class="nav-teal">병원동행·돌봄</a>
         <a href="#store" class="nav-amber">안전용품</a>
         <a href="#notice">공지·협동조합</a>
@@ -2527,9 +2556,9 @@
 
   <div class="drawer-backdrop" id="drawerBackdrop"></div>
   <div class="mobile-drawer" id="mobileDrawer" aria-label="모바일 메뉴">
+    <a href="#cases">시공사례</a>
     <a href="#about">소개</a>
     <a href="#home-safety">주거안전·집수리</a>
-    <a href="#cases">시공사례</a>
     <a href="#hospital-care">병원동행·돌봄</a>
     <a href="#store">안전용품</a>
     <a href="#notice">공지·협동조합</a>
@@ -2752,7 +2781,7 @@
               <dt>시공 전</dt>
               <dd>욕실 바닥이 타일 그대로여서 물이 튀면 미끄러웠고, 현관을 드나들 때 손을 짚을 곳이 부족했습니다.</dd>
               <dt>개선 내용</dt>
-              <dd>욕실 바닥 동선 전체에 <b>격자형 미끄럼방지 매트</b>를 맞춤 배치하고, 현관 출입구에는 타공으로 고정하는 <b>현관 손잡이</b>를 설치했습니다. 세면대 옆 벽면에도 부착형손잡이를 함께 보강했습니다.</dd>
+              <dd>욕실 바닥 동선 전체에 <b>격자형 미끄럼방지 매트</b>를 맞춤 배치하고, 현관 출입구에는 타공으로 고정하는 <b>현관 손잡이</b>를 설치했습니다. 세면대 옆 벽면에도 부착형 손잡이를 함께 보강했습니다.</dd>
               <dt>시공 후</dt>
               <dd>문 앞부터 세면대·변기 앞까지 바닥 전체가 미끄럼방지 매트로 덮여 물기로 미끄러질 위험이 줄었고, 집을 드나들 때 현관 손잡이를 잡고 안전하게 이동할 수 있게 되었습니다.</dd>
             </dl>
@@ -2784,7 +2813,7 @@
               <dt>개선 내용</dt>
               <dd>침대 옆 천장과 바닥 사이에 압력으로 고정하는 <b>기둥형 안전손잡이</b>를 세웠습니다(나사·못 없음). 욕실에는 <b>미끄럼방지 매트(90×150cm)</b>를 깔고, 문틀에는 <b>부착형 안전바(효자봉)</b>를 붙였습니다.</dd>
               <dt>시공 후</dt>
-              <dd>침대에서 일어나면 손이 바로 닿는 자리에 기둥이 서서 몸을 지탱하며 일어설 수 있게 되었습니다. 욕실 바닥은 매트로 덮었고, 문틀에는 손 잡을 곳이 생겼습니다. 천장 판이 천장에 맞닿았는지 확인했고, 한 달에 한 번 흔들어 조임을 확인하도록 안내했습니다.</dd>
+              <dd>침대에서 일어나면 손이 바로 닿는 자리에 기둥이 서서 몸을 지탱하며 일어설 수 있게 되었습니다. 욕실 바닥은 매트로 덮었고, 문틀에는 손을 잡을 곳이 생겼습니다. 천장 판이 천장에 맞닿았는지 확인했고, 한 달에 한 번 흔들어 조임을 확인하도록 안내했습니다.</dd>
             </dl>
           </article>
 
@@ -2793,7 +2822,7 @@
               <span class="case-no">사례 3</span>
               <span class="case-region">동작구 상도동</span>
             </div>
-            <h3>어두운 주방, 낡은 2구 등기구를 사각 LED등으로</h3>
+            <h3>어두운 주방, 사각 LED등 교체로 환하게</h3>
             <div class="case-photos">
               <figure>
                 <img src="images/cases/case3-kitchen-light-before.jpg" alt="주방 전등 교체 전(2구 등기구)" width="1000" height="1587" loading="lazy" decoding="async" />
@@ -2808,7 +2837,7 @@
               <dt>시공 전</dt>
               <dd>겨울 오후인데도 주방 안쪽이 어두웠습니다. 낡은 갈색 2구 등기구가 가운데만 동그랗게 밝혀, 싱크대 앞과 가스레인지 앞이 서서 일할 때 그림자에 덮였습니다.</dd>
               <dt>개선 내용</dt>
-              <dd>낡은 2구 등기구를 떼어내고 천장 상태(등기구 자리 벽지 들뜸, 물 샌 얼룩 없음)를 먼저 확인한 뒤 <b>사각 LED 60W 등기구</b>로 교체했습니다.</dd>
+              <dd>낡은 2구 등기구를 떼어내고 천장 상태(등기구 자리 벽지가 들뜨거나 물이 샌 흔적 없음)를 먼저 확인한 뒤 <b>사각 LED 60W 등기구</b>로 교체했습니다.</dd>
               <dt>시공 후</dt>
               <dd>심플한 사각 LED등이 천장에 밀착되어 주방 앞쪽을 고르게 밝힙니다. 불을 켜도 손끝이 어둡던 주방이, 이제는 바닥까지 고르게 보입니다.</dd>
             </dl>
@@ -2877,7 +2906,7 @@
             <div class="about-icon is-teal" aria-hidden="true">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 6H20M4 12H20M4 18H12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="17" cy="17" r="3" stroke="currentColor" stroke-width="2"/></svg>
             </div>
-            <h3>이원화 상담 창구</h3>
+            <h3>분야별 상담 창구</h3>
             <ul class="division-list">
               <li class="div-navy">1) 주거안전·집수리<br />010-4862-0802 전화·문자</li>
               <li class="div-teal">2) 병원동행·돌봄<br />onecare2019@naver.com 이메일 전용</li>
@@ -2889,7 +2918,7 @@
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M12 7V12L15 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
             </div>
             <h3>원케어휴 협동조합 설립 준비</h3>
-            <p style="font-size:0.95rem;color:var(--text-sub);">현재 원케어휴 명의로 운영 중이며, 사회연대경제 기반의 별도 법인 원케어휴 협동조합 설립을 준비하고 있습니다. 창립총회는 2026년 12월 28일(월) 16:00에 열립니다.</p>
+            <p style="font-size:0.95rem;color:var(--text-sub);">현재 원케어휴 명의로 운영 중이며, 사회연대경제 기반의 별도 법인 원케어휴 협동조합 설립을 준비하고 있습니다. 창립총회 공고와 일정은 <a href="#notice" style="color:var(--navy);font-weight:700;text-decoration:underline;">공지·협동조합</a> 섹션에서 확인하실 수 있습니다.</p>
           </article>
         </div>
 
@@ -2899,8 +2928,6 @@
           <span>자격: 건축기사·사회복지사·요양보호사</span>
           <span class="trust-sep" aria-hidden="true">·</span>
           <span>서울 동작구 돌봄SOS·통합돌봄 제공기관</span>
-          <span class="trust-sep" aria-hidden="true">·</span>
-          <span>원케어휴 협동조합 창립총회 2026. 12. 28.(월) 16:00</span>
         </div>
         <div class="trust-strip-bar trust-strip-sub" aria-label="대표자 수료 경력">
           <span>수료: 양천구 실내건축(집수리) 전문가과정 수료 · 강쌤철물아카데미 수료</span>
@@ -2916,7 +2943,7 @@
         <div class="section-head">
           <span class="eyebrow">주거안전·집수리</span>
           <h2 class="section-title">실제 주거 도면으로 보는 어르신 낙상 위험 구역</h2>
-          <p class="section-desc">8,800 × 6,400mm 표준 2룸 평면도에서 번호 핀을 누르거나 아래 구역 버튼을 선택해 보세요. 휴대폰에서는 선택한 구역으로 도면이 자동 확대·이동됩니다.</p>
+          <p class="section-desc">약 17평형(가로 8.8m × 세로 6.4m) 표준 2룸 평면도에서 번호 핀을 누르거나 아래 구역 버튼을 선택해 보세요. 휴대폰에서는 선택한 구역으로 도면이 자동 확대·이동됩니다.</p>
         </div>
 
         <!-- Horizontally Scrollable Zone Selector Chips -->
@@ -2951,8 +2978,8 @@
                 <button type="button" class="zoom-btn" id="zoomOutBtn" aria-label="도면 축소">−</button>
               </div>
 
-              <!-- Real 2D Architectural CAD SVG (8,800 x 6,400mm standard 2-room unit) -->
-              <svg class="cad-svg" id="cadSvg" viewBox="0 0 1120 840" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="8,800x6,400mm 표준 2룸 주거안전 2D 건축 평면도">
+              <!-- Real 2D Architectural CAD SVG (약 17평형 · 가로 8.8m x 세로 6.4m / 8,800 x 6,400mm standard 2-room unit) -->
+              <svg class="cad-svg" id="cadSvg" viewBox="0 0 1120 840" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="약 17평형(가로 8.8m × 세로 6.4m) 표준 2룸 주거안전 2D 건축 평면도">
                 <defs>
                   <pattern id="draftGrid" width="20" height="20" patternUnits="userSpaceOnUse">
                     <path d="M20 0 L0 0 0 20" fill="none" stroke="rgba(19,43,84,0.06)" stroke-width="0.8"/>
@@ -3198,7 +3225,7 @@
               <button type="button" class="detail-refocus-btn" id="refocusBtn">도면에서 보기 ↑</button>
             </div>
             <h3 id="detailTitle">표준 2룸 주거안전 예시 도면</h3>
-            <p class="detail-size" id="detailSize">8,800 × 6,400mm·01~05번 구역을 선택해 주세요</p>
+            <p class="detail-size" id="detailSize">약 17평형(가로 8.8m × 세로 6.4m)·01~05번 구역을 선택해 주세요</p>
 
             <div class="detail-block">
               <div class="detail-block-title">낙상 위험</div>
@@ -3327,6 +3354,7 @@
             <div class="email-col">
               <h4>3. 확인 후 회신 안내</h4>
               <p>담당자가 가능 일정과 이용 안내를 확인하여 회신드립니다.</p>
+              <p class="email-reply-time">이메일 회신까지 최소 5일이 소요될 수 있어, 여유 있게 미리 문의해 주세요.</p>
             </div>
           </div>
 
@@ -3452,7 +3480,7 @@
               </div>
               <div>
                 <dt>장소</dt>
-                <dd>면이랑 밥이랑 (서울 동작구 여의대방로24길 85-1 1층)</dd>
+                <dd>면이랑 밥이랑 (<a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EB%8F%99%EC%9E%91%EA%B5%AC%20%EC%97%AC%EC%9D%98%EB%8C%80%EB%B0%A9%EB%A1%9C24%EA%B8%B8%2085-1" target="_blank" rel="noopener noreferrer" class="notice-map-link">서울특별시 동작구 여의대방로24길 85-1 1층 · 네이버지도 <span aria-hidden="true">↗</span></a>)</dd>
               </div>
               <div>
                 <dt>의결사항</dt>
@@ -3503,7 +3531,7 @@
             <h3>원케어휴 협동조합 설립 안내</h3>
             <p>
               원케어휴는 현재 운영 중인 법인과 별도로, 사회연대경제 기반의 일반 협동조합(<strong>원케어휴 협동조합</strong>)을 신규 설립 중입니다.
-              창립총회는 2026년 12월 28일(월) 16:00 <strong>면이랑 밥이랑</strong>(서울 동작구 여의대방로24길 85-1 1층)에서 열리며,
+              창립총회는 2026년 12월 28일(월) 16:00 <strong>면이랑 밥이랑</strong>(<a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EB%8F%99%EC%9E%91%EA%B5%AC%20%EC%97%AC%EC%9D%98%EB%8C%80%EB%B0%A9%EB%A1%9C24%EA%B8%B8%2085-1" target="_blank" rel="noopener noreferrer" class="notice-map-link">서울특별시 동작구 여의대방로24길 85-1 1층 · 네이버지도 <span aria-hidden="true">↗</span></a>)에서 열리며,
               설립 절차 및 공식 변경 사항은 완료 시점에 맞춰 투명하게 안내해 드리겠습니다.
             </p>
           </article>
@@ -3522,7 +3550,7 @@
     </section>
 
     <!-- =====================================================================
-         8. Filterable FAQ Section (#faq — 12 Items, Item 6 Open)
+         8. Filterable FAQ Section (#faq — 13 Items, Item 6 Open)
          ===================================================================== -->
     <section class="section section-white" id="faq">
       <div class="container">
@@ -3532,8 +3560,8 @@
         </div>
 
         <div class="faq-filters" role="group" aria-label="질문 분류">
-          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">전체 (12)</button>
-          <button type="button" class="filter-btn" data-filter="safety" aria-pressed="false">주거안전·집수리 (6)</button>
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">전체 (13)</button>
+          <button type="button" class="filter-btn" data-filter="safety" aria-pressed="false">주거안전·집수리 (7)</button>
           <button type="button" class="filter-btn" data-filter="hospital" aria-pressed="false">병원동행·돌봄 (3)</button>
           <button type="button" class="filter-btn" data-filter="system" aria-pressed="false">돌봄SOS·통합돌봄 (2)</button>
           <button type="button" class="filter-btn" data-filter="store" aria-pressed="false">안전용품 (1)</button>
@@ -3640,7 +3668,7 @@
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-panel" id="ans-8">
-              <div class="faq-answer">공적 서비스 신청은 거주지 동주민센터 방문·전화, 서울시 다산콜 120(3번), 또는 안심돌봄120(1668-0120)으로 접수하실 수 있습니다. 원케어휴는 서울 동작구 돌봄SOS·통합돌봄 제공기관으로 지정·협약 분야의 현장 서비스를 제공합니다.</div>
+              <div class="faq-answer">공적 서비스 신청은 거주지 동주민센터 방문·전화, 서울특별시 다산콜 120(3번), 또는 안심돌봄120(1668-0120)으로 접수하실 수 있습니다. 원케어휴는 서울 동작구 돌봄SOS·통합돌봄 제공기관으로 지정·협약 분야의 현장 서비스를 제공합니다.</div>
             </div>
           </div>
 
@@ -3695,6 +3723,19 @@
               <div class="faq-answer">현장 업무 중 문의가 누락되지 않도록 희망 지역(동)·시기·필요한 도움 내용을 기록으로 정확히 확인하고 회신드리기 위해 onecare2019@naver.com으로만 접수합니다. 첫 메일에는 주민등록번호·상세 주소·진료 기록 같은 민감한 개인정보는 적지 말고 간단한 문의 내용만 보내주세요.</div>
             </div>
           </div>
+
+          <div class="faq-item" id="faq-13" data-category="safety">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="ans-13">
+              <span class="faq-q-wrap">
+                <span class="faq-cat-tag">주거안전·집수리</span>
+                <span class="faq-q">13. 시공 후 문제가 생기면 A/S는 어떻게 받나요?</span>
+              </span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="ans-13">
+              <div class="faq-answer">시공 후 손잡이 흔들림이나 작동 이상이 생기면 사진과 함께 연락 주세요. 상태를 먼저 확인한 뒤, 시공 보완이나 부품 교체 필요 여부를 안내해 드립니다. (제품 자체 보증 및 공적 연계·자비 시공 기준에 따라 처리 범위가 달라질 수 있습니다.)</div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -3708,7 +3749,7 @@
       <div class="footer-head">
         <img class="footer-ci" src="images/onecarehu-ci.png" alt="원케어휴 CI" width="40" height="40" loading="lazy" />
         <span class="footer-brand">원케어휴</span>
-        <span class="footer-pill">서울 동작구 돌봄SOS·통합돌봄 제공기관 · 원케어휴 협동조합 창립총회 2026. 12. 28.</span>
+        <span class="footer-pill">서울 동작구 돌봄SOS·통합돌봄 제공기관 · 원케어휴 협동조합 설립 준비 중</span>
       </div>
 
       <div class="footer-contacts">
@@ -3724,11 +3765,11 @@
       </div>
 
       <div class="footer-info">
-        <p>대표 구자영 | 서울시 동작구 노량진로 140, 2층 | 사업자등록번호 719-81-01946</p>
+        <p>대표 구자영 | 서울특별시 동작구 노량진로 140, 2층 | 사업자등록번호 719-81-01946</p>
         <p>자격: 건축기사·사회복지사·요양보호사</p>
         <p>수료: 양천구 실내건축(집수리) 전문가과정 수료 · 강쌤철물아카데미 수료</p>
         <p>공적 신청 안내: 거주지 동주민센터·다산콜 120(3번)·안심돌봄120(1668-0120)</p>
-        <p>원케어휴 협동조합 설립 준비 중 · 창립총회 2026. 12. 28.(월) 16:00 (완료 시점에 맞춰 기관 정보를 갱신합니다.)</p>
+        <p>원케어휴 협동조합 창립총회 공고는 공지·협동조합 섹션에 안내하고 있습니다. (완료 시점에 맞춰 기관 정보를 갱신합니다.)</p>
       </div>
 
       <div class="footer-store-note">
@@ -3874,7 +3915,7 @@
           badge: '전체 도면',
           title: '표준 2룸 주거안전 예시 도면',
           shortLabel: '전체 도면',
-          size: '8,800 × 6,400mm·01~05번 구역을 선택해 주세요',
+          size: '약 17평형(가로 8.8m × 세로 6.4m)·01~05번 구역을 선택해 주세요',
           risk: '물기(욕실), 단차(현관·문턱), 어두운 야간 동선(침실~화장실)이 겹치는 곳에서 사고가 자주 발생합니다.',
           items: [
             '<strong>욕실·현관:</strong> 안전손잡이, 미끄럼방지 매트, 문턱 경사로',
