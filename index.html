@@ -1534,6 +1534,26 @@
       box-shadow: var(--shadow-sm);
     }
 
+    .care-news-list {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .care-news-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      text-align: center;
+    }
+
+    .care-news-item + .care-news-item {
+      padding-top: 22px;
+      border-top: 1px dashed var(--teal-border);
+    }
+
     .care-news-eyebrow {
       display: inline-block;
       padding: 3px 12px;
@@ -3482,16 +3502,30 @@
         </p>
 
         <!-- 참고 소식 · 통합돌봄 읽을거리 (외부 기사 링크 — 원문 연결만, 본문·이미지 미복제) -->
-        <aside class="care-news-box" id="care-news" aria-labelledby="care-news-title">
-          <span class="care-news-eyebrow">참고 소식 · 통합돌봄 읽을거리</span>
-          <h3 class="care-news-title" id="care-news-title">
-            <a href="https://www.careyounews.org/news/articleView.html?idxno=12945" target="_blank" rel="noopener noreferrer">[만화로 보는 통합돌봄 001] 요양병원 간병비 건강보험, 왜 4개월 뒤 비싸질까? <span aria-hidden="true">↗</span></a>
-          </h3>
-          <p class="care-news-meta">
-            출처 <strong>캐어유 뉴스</strong> · 입력 <time datetime="2026-12-10">2026. 12. 10.</time> · 수정 <time datetime="2026-12-25">2026. 12. 25.</time>
-          </p>
-          <p class="care-news-desc">요양병원 간병비 건강보험 제도를 만화로 쉽게 풀어낸 캐어유 뉴스 기사입니다. (외부 기사 · 새 창에서 원문 보기)</p>
-          <a href="https://www.careyounews.org/news/articleView.html?idxno=12945" target="_blank" rel="noopener noreferrer" class="care-news-link" id="careNewsLink">캐어유 뉴스에서 원문 보기 <span aria-hidden="true">↗</span></a>
+        <aside class="care-news-box" id="care-news" aria-labelledby="care-news-eyebrow">
+          <span class="care-news-eyebrow" id="care-news-eyebrow">참고 소식 · 통합돌봄 읽을거리</span>
+          <div class="care-news-list">
+            <article class="care-news-item">
+              <h3 class="care-news-title">
+                <a href="https://www.careyounews.org/news/articleView.html?idxno=13070" target="_blank" rel="noopener noreferrer">[만화로 보는 통합돌봄 008] 어르신 집 앞까지 먼저 찾아가는 통합돌봄 <span aria-hidden="true">↗</span></a>
+              </h3>
+              <p class="care-news-meta">
+                출처 <strong>캐어유 뉴스</strong> · 입력 <time datetime="2026-12-17">2026. 12. 17.</time> · 수정 <time datetime="2026-12-25">2026. 12. 25.</time>
+              </p>
+              <p class="care-news-desc">어르신 집 앞까지 먼저 찾아가는 통합돌봄을 만화로 쉽게 풀어낸 캐어유 뉴스 기사입니다. (외부 기사 · 새 창에서 원문 보기)</p>
+              <a href="https://www.careyounews.org/news/articleView.html?idxno=13070" target="_blank" rel="noopener noreferrer" class="care-news-link" id="careNewsLink008" aria-label="통합돌봄 008편 캐어유 뉴스 원문 보기 (새 창에서 열림)">캐어유 뉴스에서 원문 보기 <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="care-news-item">
+              <h3 class="care-news-title">
+                <a href="https://www.careyounews.org/news/articleView.html?idxno=12945" target="_blank" rel="noopener noreferrer">[만화로 보는 통합돌봄 001] 요양병원 간병비 건강보험, 왜 4개월 뒤 비싸질까? <span aria-hidden="true">↗</span></a>
+              </h3>
+              <p class="care-news-meta">
+                출처 <strong>캐어유 뉴스</strong> · 입력 <time datetime="2026-12-10">2026. 12. 10.</time> · 수정 <time datetime="2026-12-25">2026. 12. 25.</time>
+              </p>
+              <p class="care-news-desc">요양병원 간병비 건강보험 제도를 만화로 쉽게 풀어낸 캐어유 뉴스 기사입니다. (외부 기사 · 새 창에서 원문 보기)</p>
+              <a href="https://www.careyounews.org/news/articleView.html?idxno=12945" target="_blank" rel="noopener noreferrer" class="care-news-link" id="careNewsLink">캐어유 뉴스에서 원문 보기 <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
           <p class="care-news-copyright">※ 기사 저작권은 캐어유 뉴스에 있으며, 원문 링크로만 연결합니다.</p>
         </aside>
       </div>
