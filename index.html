@@ -1517,6 +1517,106 @@
       text-align: center;
     }
 
+    /* 참고 소식 · 통합돌봄 읽을거리 (외부 기사 링크) */
+    .care-news-box {
+      margin-top: 20px;
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      text-align: center;
+      background: var(--white);
+      border: 1.5px solid var(--teal-border);
+      border-top: 4px solid var(--teal);
+      border-radius: var(--r-xl);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .care-news-eyebrow {
+      display: inline-block;
+      padding: 3px 12px;
+      border-radius: 999px;
+      background: var(--teal-soft);
+      border: 1px solid var(--teal-border);
+      color: var(--teal);
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
+
+    .care-news-title {
+      margin: 0;
+      font-size: clamp(1.06rem, 2.2vw, 1.24rem);
+      font-weight: 800;
+      color: #115E59;
+      line-height: 1.5;
+      word-break: keep-all;
+    }
+
+    .care-news-title a {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 4px;
+    }
+
+    .care-news-title a:hover {
+      color: var(--teal-hover);
+    }
+
+    .care-news-meta {
+      margin: 0;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-sub);
+    }
+
+    .care-news-meta strong {
+      color: var(--teal);
+    }
+
+    .care-news-desc {
+      margin: 0;
+      max-width: 680px;
+      font-size: 0.95rem;
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .care-news-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 10px 22px;
+      border-radius: var(--r-md);
+      background: var(--teal);
+      color: var(--white);
+      font-size: 0.95rem;
+      font-weight: 800;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .care-news-link:hover {
+      background: var(--teal-hover);
+      transform: translateY(-1px);
+    }
+
+    .care-news-copyright {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--text-sub);
+    }
+
+    @media (max-width: 560px) {
+      .care-news-link {
+        width: 100%;
+        max-width: 320px;
+      }
+    }
+
     /* =====================================================================
        6. Separate Store Section (#store — Warm Amber)
        ===================================================================== */
@@ -3379,6 +3479,20 @@
         <p class="teal-helper-note">
           집수리·안전손잡이 등 주거안전 문의는 010-4862-0802(업무 중 부재 시 문자)로 연락해 주세요.
         </p>
+
+        <!-- 참고 소식 · 통합돌봄 읽을거리 (외부 기사 링크 — 원문 연결만, 본문·이미지 미복제) -->
+        <aside class="care-news-box" id="care-news" aria-labelledby="care-news-title">
+          <span class="care-news-eyebrow">참고 소식 · 통합돌봄 읽을거리</span>
+          <h3 class="care-news-title" id="care-news-title">
+            <a href="https://www.careyounews.org/news/articleView.html?idxno=12945" target="_blank" rel="noopener noreferrer">[만화로 보는 통합돌봄 001] 요양병원 간병비 건강보험, 왜 4개월 뒤 비싸질까? <span aria-hidden="true">↗</span></a>
+          </h3>
+          <p class="care-news-meta">
+            출처 <strong>캐어유 뉴스</strong> · 입력 <time datetime="2026-12-10">2026. 12. 10.</time> · 수정 <time datetime="2026-12-25">2026. 12. 25.</time>
+          </p>
+          <p class="care-news-desc">요양병원 간병비 건강보험 제도를 만화로 쉽게 풀어낸 캐어유 뉴스 기사입니다. (외부 기사 · 새 창에서 원문 보기)</p>
+          <a href="https://www.careyounews.org/news/articleView.html?idxno=12945" target="_blank" rel="noopener noreferrer" class="care-news-link" id="careNewsLink">캐어유 뉴스에서 원문 보기 <span aria-hidden="true">↗</span></a>
+          <p class="care-news-copyright">※ 기사 저작권은 캐어유 뉴스에 있으며, 원문 링크로만 연결합니다.</p>
+        </aside>
       </div>
     </section>
 
